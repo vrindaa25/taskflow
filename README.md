@@ -140,8 +140,16 @@ I used the **CodeZero AI IDE** VS Code extension (`frigga.code0` v2.3.5, connect
 
 Run `npm run dev` in both `server/` and `client/` to explore the three primary views:
 1. **Workspace Overview** — High-contrast Bento dashboard with completion velocity, overdue count, status/priority distributions, and clickable team workload cards.
+<img width="1443" height="880" alt="Screenshot 2026-12-19 at 2 54 17 PM" src="https://github.com/user-attachments/assets/119c2218-d9fd-4645-8155-4b003b084b45" />
+
 2. **Task Manager & Filters** — Debounced search, status/priority/overdue filters, sort order toggle, inline status dropdown, and pagination.
+<img width="1456" height="873" alt="Screenshot 2026-12-19 at 2 54 47 PM" src="https://github.com/user-attachments/assets/f2d2e011-1f4d-473e-a421-791f8f54a808" />
+
 3. **Create / Edit & Delete Modals** — Client + server Zod validation messages, tag previews, and delete confirmation.
+<img width="1443" height="876" alt="Screenshot 2026-12-19 at 2 55 11 PM" src="https://github.com/user-attachments/assets/0490b496-96b4-4f8e-b0c8-f5b2fe38e239" />
+<img width="1360" height="837" alt="Screenshot 2026-12-20 at 12 36 16 PM" src="https://github.com/user-attachments/assets/4acf6ed8-ff7c-4517-b42e-784ab52ce342" />
+<img width="1311" height="838" alt="Screenshot 2026-12-20 at 12 36 34 PM" src="https://github.com/user-attachments/assets/cbe7256f-4185-402f-abf4-e27e99926041" />
+
 
 ## Key Debugging Lessons
 
